@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My First Application</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="hintlogin">Put your Login here</string>
+    <string name="hintpassword">Put your Password here</string>
+    <string name="btnok">Validate</string>
+</resources>

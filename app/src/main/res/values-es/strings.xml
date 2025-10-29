@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi primera Applicacion</string>
+    <string name="login">usuario</string>
+    <string name="password">contrasena</string>
+    <string name="hintlogin">Put your Login here</string>
+    <string name="hintpassword">Put your Password here</string>
+    <string name="btnok">Validar</string>
+</resources>
